@@ -41,4 +41,4 @@ Main command : `/dustbin`
   
   
 ## Demo  
-![demo](assets/screenshot/demo.gif?raw=true)  
+![demo](../blob/master/assets/screenshot/demo.gif?raw=true)  
