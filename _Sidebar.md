@@ -1,0 +1,1 @@
+[Download](../releases/latest)
