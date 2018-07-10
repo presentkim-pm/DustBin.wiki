@@ -1,2 +1,2 @@
-[**Home**](..)
+[**Home**](..)  
 [**Download**](../releases/latest)  
